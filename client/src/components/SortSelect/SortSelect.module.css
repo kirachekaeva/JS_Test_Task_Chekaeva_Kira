@@ -1,0 +1,37 @@
+.sort_controls {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.sort_label {
+    color: var(--background-blue);
+}
+
+.sort_select {
+    border-radius: 15px;
+    background-color: var(--white);
+    cursor: pointer;
+}
+
+.sort_option {
+    background-color: var(--white);
+}
+
+@media (max-width: 768px) {
+    .sort_label {
+        font-size: 16px;
+    }
+
+    .sort_select {
+        max-height: 30px;
+        font-size: 16px;
+    }
+
+    .sort_option {
+        max-height: 20px;
+        font-size: 16px;
+    }
+
+}

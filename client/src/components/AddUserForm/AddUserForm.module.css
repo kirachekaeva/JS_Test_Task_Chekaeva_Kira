@@ -1,0 +1,158 @@
+.user_container {
+  padding: 16px;
+  min-height: 80px;
+  max-width: 960px;
+  width: 100%;
+  position: relative;
+  border: none;
+  background-color: var(--blue);
+  border-radius: 25px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.add_user_section {
+  width: 100%;
+  max-width: 960px;
+  box-sizing: border-box;
+}
+
+.add_button {
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  display: block;
+  margin: 16px;
+  margin-left: auto;
+
+}
+
+.user_name {
+  color: var(--white);
+  margin: 0;
+  white-space: nowrap;      /* Запрещает переносы */
+  overflow: hidden;         /* Обрезает то, что не влезло */
+  text-overflow: ellipsis;  /* Добавляет "..." */
+}
+
+.user_email {
+  color: var(--white);
+  font-size: 16px;
+  margin: 4px 0 0;
+  white-space: nowrap;      /* Запрещает переносы */
+  overflow: hidden;         /* Обрезает то, что не влезло */
+  text-overflow: ellipsis;  /* Добавляет "..." */
+}
+
+.user_group {
+  color: var(--light-blue);
+  font-size: 15px;
+  margin: 4px 0 0;
+}
+
+.change_userInfo_button {
+  margin-left: auto;
+  border: none;
+  background-color: transparent;
+  color: var(--white);
+  text-decoration: underline;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px; /* добавили padding для лучшего тач-таргета */
+  min-width: 100px; /* чтобы кнопка не сжималась */
+  justify-content: center;
+}
+
+.cancel_button {
+  border: none;
+  border-radius: 15px;
+  padding: 5px 10px;
+  background-color: var(--white);
+  color: var(--blue);
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s ease, transform 0.15s ease; 
+}
+
+.cancel_button:hover {
+  background-color: var(--light-blue); 
+  transform: translateY(-2px); 
+}
+
+.form_buttons{
+    display: flex;
+    flex-direction: column;
+}
+.change_img {
+  width: 20px;
+  height: 20px;
+}
+
+.userInfo_container {
+  display: flex;
+  margin: 0 16px 0 0; /* отступ справа от контента до кнопки */
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1; /* занимает всё доступное пространство */
+  min-width: 0; /* позволяет обрезать длинный текст */
+}
+
+/* Поля ввода */
+.user_input {
+  border-radius: 12px;
+  padding: 12px;
+  margin: 6px 0;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px; /* важно для iOS */
+  color: var(--blue);
+  border: 1px solid var(--light-blue);
+}
+
+/* === АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ === */
+@media (max-width: 768px) {
+  .user_container {
+    padding: 20px;
+    min-height: 120px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .userInfo_container {
+    margin: 0;
+    align-items: stretch;
+  }
+
+  .user_name {
+    font-size: 20px;
+  }
+
+  .user_email,
+  .user_group {
+    font-size: 17px;
+  }
+
+  .change_userInfo_button {
+    margin-left: 0;
+    padding: 14px;
+    font-size: 17px;
+    min-height: 48px; /* рекомендуемый минимум для тач-целей */
+    justify-content: center;
+  }
+
+  .user_input {
+    padding: 14px;
+    font-size: 17px;
+    border-radius: 14px;
+  }
+}

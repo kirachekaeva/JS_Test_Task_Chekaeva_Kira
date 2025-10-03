@@ -1,0 +1,60 @@
+.user_container {
+  background-color: var(--white);
+  margin: 20px;
+  margin-top: 100px;
+  padding: 10px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.user_avatar {
+  width: 400px;
+  height: 400px;
+}
+
+.userInfo_container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px;
+  max-width: 50%;
+}
+
+.user_email {
+  color: var(--blue);
+}
+
+.go_back_btn{
+    align-self: flex-start;
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 768px) {
+  .user_container {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .userInfo_container {
+    max-width: 100%;
+    padding: 16px;
+  }
+  .user_email {
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    word-break: break-all;
+  }
+
+  .user_avatar{
+    max-height: 300px;
+    max-width: 300px;
+    object-fit: cover;
+  }
+}

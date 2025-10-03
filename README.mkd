@@ -1,0 +1,42 @@
+# Тестовое задание на стажировку JS-разработчика
+
+Фулстек-приложение, реализованное в рамках тестового задания.  
+**Фронтенд**: React + TypeScript + MobX  
+**Бэкенд**: TypeScript + Express + Prisma ORM  
+**База данных**: SQLite
+**Seed-данные**: включены для демонстрации функциональности
+
+---
+
+### Установка зависимостей
+Бэкенд
+```
+cd server && npm install
+```
+Фронтенд
+```
+cd ../client && npm install
+```
+###  Настройка базы данных и seed-данных
+```
+cd server
+npx prisma migrate dev --name init
+npx prisma db seed
+```
+### Запуск приложения (для бэкенда и фронтенда)
+```
+npm run dev
+```
+
+## Стэк технологий
+### **Frontend**
+* React
+* TypeScript
+* MobX (для управления состоянием)
+* Axios (для запросов к API)
+* Vite
+### **Backend**
+* Node.js + Express
+* TypeScript
+* Prisma ORM
+* SQLite (в целях упрощения развёртывания)
